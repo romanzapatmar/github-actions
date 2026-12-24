@@ -1,0 +1,1 @@
+console.log("Please run Github Workflow to execute the script.");
